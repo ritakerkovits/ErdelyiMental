@@ -43,7 +43,7 @@ export default function AlomelemzésPage() {
                 as="figure"
               >
                   <blockquote className="text-left text-dark-grey  text-sm md:text-base italic font-medium leading-relaxed">
-                    <p>"A hullámok, a hullámok, tenger-habból hogy meg árok,</p>
+                    <p>"A hullámok, a hullámok, tenger-habból hegy meg árok,</p>
                     <p className="ml-1">fodrosulnak a hullámok, a hullámok, mint az álmok,</p>
                     <p className="ml-1">part-szegélyről visszahullnak a hullámok, a hullámok."</p>
                   </blockquote>

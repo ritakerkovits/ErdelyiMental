@@ -152,6 +152,23 @@ const testimonials = [
     fullText:
       '"Élsportolóként számomra nemcsak a fizikai edzések, hanem a mentális munka is kiemelten fontos. Úgy gondolom, hogy a siker legalább annyira múlik a mentális felkészültségen, mint a pályán végzett fizikai munkán. A versenyek előtt rendszeresen alkalmazok vizualizációs technikákat, fejben újra és újra lefutom a távot, elképzelem a rajtot, a ritmust, és azt is, hogyan fogok reagálni, ha váratlan helyzet adódik. Kálmán ebben is sokat segített és segít. A 2024 nyarától vele végzett többlépcsős lélektani munka eredményeként a versenyhelyzetekhez köthető kezdeti intenzív szorongásom, aggodalmam fokozatosan oldódott. Önbizalmam, mentális stabilitásom újraépítésével egyre határozottabbá, magabiztosabbá váltam és 2 év „hullámvasút” után magamra találva újra szárnyalok. A folyamatos pszichoterápia kifejezetten segít abban, hogy önbizalmamat visszanyerjem és nyugodt maradjak, végig jól fókuszáljak illetve lehető legjobb formámat hozzam. A mentális felkészülést a napi rutinom részévé tettem. Meggyőződésem, hogy aki csak a testét edzi, de a mentalitásával nem foglalkozik, az nem tud hosszú távon sikeres lenni nemzetközi szinten. Hiszek abban, hogy a teljesítmény jelentős része fejben dől el. Szeretném, ha a fiatalabb sportolók is felismernék a mentális munka erejét. Edzőmmel és Kálmánnal együtt azon dolgozunk, hogy a testi és lelki egyensúly stabilizálásával folyamatosan tudjak magas szinten sportolni."',
   },
+    {
+    id: 10,
+    name: "Busa Andrea",
+    title: "Kick-box válogatott",
+    image: "/images/busa-andrea.jpg",
+    achievements: [
+      "Világjátékok 2025 Csengtu 1. hely, pointfighting",
+      "Küzdősportok Világjátéka 2023 Rijád 1. hely, pointfighting",
+      "Európa Játékok 2023 Krakkó 2. hely, pointfighting",
+      "Világbajnokság 2019 Szarajevó 1. hely, light contact; 2019 Antalya 1. hely, pointfighting; 2019 Antalya 1. hely, kick-light; 2021 Jesolo 1. hely, pointfighting",
+      "Európa-bajnokság 2016 Loutraki 1. hely, pointfighting; 2018 Pozsony 1. hely, kick-light; 2018 Maribor 1. hely, pointfighting",
+    ],
+    shortText:
+      '"Sportolói karrierem legfontosabb és egyben utolsó versenyére készülve ismerkedtem meg Dr. Erdélyi Kálmánnal. Abban az időszakban az edzések, a versenyzés és a munkahelyi terhelés miatt kifejezetten nehéz időszakot éltem meg. A Világjátékok előtt..."',
+    fullText:
+      '"Sportolói karrierem legfontosabb és egyben utolsó versenyére készülve ismerkedtem meg Dr. Erdélyi Kálmánnal. Abban az időszakban az edzések, a versenyzés és a munkahelyi terhelés miatt kifejezetten nehéz időszakot éltem meg. A Világjátékok előtt három hónappal kezdtük el a közös munkát, és ez alatt a viszonylag rövid idő alatt is rendkívül sokat fejlődtem. Megtanultam a stresszhelyzeteket sokkal könnyebben és konstruktívabban kezelni, javult a fókuszáltságom, ennek hatására pedig az önbizalmam is jelentősen erősödött. Hálás vagyok Kálmánnak, hogy segítségével el tudtam érni a magam elé kitűzött célokat, és ami talán még ennél is fontosabb, hogy a közös munka a magánéletemben is egy sokkal kiegyensúlyozottabb, harmonikusabb emberré tett."'
+  },
 ]
 
 export default function ReferenciakPage() {
@@ -207,7 +224,7 @@ export default function ReferenciakPage() {
               const expanded = isExpanded(testimonial.id)
               const imageDimensions = getImageDimensions(testimonial.id)
               const isImageOnRight =
-                testimonial.id === 2 || testimonial.id === 4 || testimonial.id === 6 || testimonial.id === 8
+                testimonial.id === 2 || testimonial.id === 4 || testimonial.id === 6 || testimonial.id === 8 || testimonial.id === 10
 
               return (
               <AnimatedElement key={testimonial.id} animation="fadeUp" delay={100 + index * 150}>

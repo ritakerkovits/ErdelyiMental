@@ -15,7 +15,7 @@ const HeroSection = () => {
               <div className="lg:w-[700px]">
                 <h1 className="text-[22px] md:text-4xl text-dark-font font-medium leading-tight mb-1 lg:w-full">Pszichoterápiás magánrendelés</h1>
                 <h2 className="text-xl md:text-3xl text-dark-font font-medium leading-tight w-full md:max-w-[800px]">
-                  Mentális segítségnyújtás sportolók és élsportolók számára
+                  Mentális segítségnyújtás sportolók és élsportolók számára is
                 </h2>
               </div>
               </AnimatedElement>
