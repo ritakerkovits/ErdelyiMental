@@ -51,7 +51,7 @@ export default function BemutatkozasPage() {
 
   const qualifications = [
     "1993: Semmelweis Egyetem ÁOK",
-    "1998: pszichiátria szakvizsga",
+    "1999: pszichiátria szakvizsga",
     "2003: pszichoterápia szakvizsga",
     "2005: pszichiátriai orvosi rehabilitáció szakvizsga",
   ]
