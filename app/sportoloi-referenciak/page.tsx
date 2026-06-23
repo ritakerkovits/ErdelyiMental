@@ -15,9 +15,10 @@ const testimonials = [
     image: "/images/muhari-eszter.jpg",
     achievements: [
       "Párizs 2024 Olimpia 3. hely, női párbajtőr egyéni",
-      "2x Felnőtt Európa-bajnoki ezüstérem, női párbajtőr csapat",
-      "Felnőtt Világkupa 2025 Barcelona 1. hely; Marrakesh 1. hely, női párbajtőr egyéni ",
-      "4x Felnőtt Országos Bajnokság 1. hely, női párbajtőr egyéni",
+      "Antony 2026 Európa-Bajnokság 3. hely, női párbajtőr egyéni",
+      "3x Felnőtt Európa-bajnoki ezüstérem, női párbajtőr csapat",
+      "Felnőtt Világkupa 2025 Barcelona 1. hely; Marrakesh 1. hely; Vancuover 3. hely; 2026 Doha GP 1. hely; Budapest GP 2. hely; Kolumbia GP 2. hely, női párbajtőr egyéni ",
+      "6x Felnőtt Országos Bajnokság 1. hely, női párbajtőr egyéni",
     ],
     shortText:
       '"Dr. Erdélyi Kálmán munkájában különösen kiemelkedő a vizualizációs technikák alkalmazása, amelyek hatékonyan segítettek a céljaim elérésében. Pár hónap közös munka során megtapasztalhattam, milyen jelentős hatása van annak, ha a mentális felkészülést strukturáltan, tudatosan végezzük..."',
@@ -33,7 +34,7 @@ const testimonials = [
       "Olimpiai Játékok 2024, 4. hely",
       "Felnőtt Világbajnokság 2024, egyéni 2. hely, csapat 1. hely; 2025, egyéni 2. hely, váltó 2. hely",
       "Felnőtt Európa-bajnokság 2021, egyéni 2. hely, csapat 1. hely; 2025, egyéni 4. hely, csapat 1. hely, vegyes váltó 1. hely",
-      "Felnőtt Világkupa 2023, 1. hely; 2024, 1. hely; Világkupa Döntő 2025, 3. hely",
+      "Felnőtt Világkupa 2023, 1. hely; 2024, 1. hely; Világkupa Döntő 2025, 3. hely; 2026 Kairo 1. hely; Pazardzhik 2. hely; Budapest 1. hely",
       "Junior Európa-bajnokság 2018, 2. hely; 2019, 3. hely",
       "Felnőtt Országos Bajnokság 2., 3. hely, 1. hely (2025)",
     ],
