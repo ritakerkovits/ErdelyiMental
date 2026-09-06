@@ -32,8 +32,8 @@ const testimonials = [
     image: "/images/guzi-blanka.jpeg",
     achievements: [
       "Olimpiai Játékok 2024, 4. hely",
-      "Felnőtt Világbajnokság 2024, egyéni 2. hely, csapat 1. hely; 2025, egyéni 2. hely, váltó 2. hely",
-      "Felnőtt Európa-bajnokság 2021, egyéni 2. hely, csapat 1. hely; 2025, egyéni 4. hely, csapat 1. hely, vegyes váltó 1. hely",
+      "Felnőtt Világbajnokság 2024, egyéni 2. hely, csapat 1. hely; 2025, egyéni 2. hely, váltó 2. hely; 2026, egyéni 1. hely, vegyes váltó 3. hely",
+      "Felnőtt Európa-bajnokság 2021, egyéni 2. hely, csapat 1. hely; 2025, egyéni 4. hely, csapat 1. hely, vegyes váltó 1. hely; 2026, egyéni 3. hely, csapat 1. hely, vegyes váltó 1. hely",
       "Felnőtt Világkupa 2023, 1. hely; 2024, 1. hely; Világkupa Döntő 2025, 3. hely; 2026 Kairo 1. hely; Pazardzhik 2. hely; Budapest 1. hely",
       "Junior Európa-bajnokság 2018, 2. hely; 2019, 3. hely",
       "Felnőtt Országos Bajnokság 2., 3. hely, 1. hely (2025)",
